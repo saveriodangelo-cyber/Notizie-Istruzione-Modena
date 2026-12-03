@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_at_utc": "2026-12-02T07:11:58+00:00",
+  "last_checked_at_utc": "2026-12-03T09:00:14+00:00",
   "latest_items": [
     {
       "date": "3 dicembre 2026",
@@ -22,6 +22,13 @@
       "number": "",
       "title": "IeFP – Progetto “Accoglienza” per le classi prime del Polo Professionale",
       "url": "https://www.convittocorreggio.edu.it/circolare/iefp-progetto-accoglienza-per-le-classi-prime-del-polo-professionale-2/"
+    },
+    {
+      "date": "3 dicembre 2026",
+      "id": "7a2832460063b1563105",
+      "number": "",
+      "title": "2026 02 Dic circ. n.157 Avviso interno per la selezione e il conferimento degli incarichi di Docente Tutor e Orientatore Avviso interno per la selezione e il conferimento degli incarichi di Docente Tutor e Docente Orientatore – Anno Scolastico 2026/2027",
+      "url": "https://www.convittocorreggio.edu.it/circolare/avviso-interno-per-la-selezione-e-il-conferimento-degli-incarichi-di-docente-tutor-e-orientatore/"
     },
     {
       "date": "3 dicembre 2026",
@@ -88,13 +95,6 @@
     },
     {
       "date": "3 dicembre 2026",
-      "id": "dcae3ec9335b73c4848f",
-      "number": "",
-      "title": "2026 24 Nov circ. n.140 Convocazione commissione e tutor FSL Convocazione commissione e tutor FSL",
-      "url": "https://www.convittocorreggio.edu.it/circolare/convocazione-commissione-e-tutor-fsl/"
-    },
-    {
-      "date": "3 dicembre 2026",
       "id": "f644c01aa52b628ff81a",
       "number": "",
       "title": "2",
@@ -133,6 +133,7 @@
     "b8c0fbc622317f39e834",
     "040394c0e5c931209e31",
     "7d309ce5bfb6c96b6656",
+    "7a2832460063b1563105",
     "1480188516c30d6a3b59",
     "58140adb68abc8c40688",
     "74d04fc2f4a3485ab758",
@@ -142,12 +143,12 @@
     "2abaaf29e6445b0d1625",
     "3eb5c8c543db1a3bc739",
     "b3c9a420d9ca2dbeeef2",
-    "dcae3ec9335b73c4848f",
     "f644c01aa52b628ff81a",
     "9b764765971a1e33e24d",
     "cb6c29c03c7bb679eefb",
     "16e00da5b31e521496e7",
     "4720f74e8623525e0696",
+    "dcae3ec9335b73c4848f",
     "4d1763075c34a9b7baae",
     "ccb56d7032d216aa6fbe",
     "98912458f300c39a720f",
