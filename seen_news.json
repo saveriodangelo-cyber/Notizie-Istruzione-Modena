@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_checked_at_utc": "2026-12-02T04:57:17+00:00"
+    "last_checked_at_utc": "2026-12-03T04:51:43+00:00"
   },
   "https://mo.istruzioneer.gov.it/": {
     "latest_items": [
@@ -133,6 +133,12 @@
   "https://re.istruzioneer.gov.it/": {
     "latest_items": [
       {
+        "date": "2 Dicembre 2026",
+        "id": "5723974ca9f7c292",
+        "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – VENTIDUESIMA FASE",
+        "url": "https://re.istruzioneer.gov.it/2026/12/02/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventiduesima-fase/"
+      },
+      {
         "date": "1 Dicembre 2026",
         "id": "52b7eaa602451960",
         "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – VENTUNESIMA FASE",
@@ -245,15 +251,10 @@
         "id": "65c104d0e19aa90d",
         "title": "D.D.G. 2939/025 – GM B022 – AJ56 – AC56 – AB56 – AM2C – integrazione",
         "url": "https://re.istruzioneer.gov.it/2026/10/01/d-d-g-2939-025-gm-b022-aj56-ac56-ab56-am2c-integrazione/"
-      },
-      {
-        "date": "1 Ottobre 2026 23 Ottobre 2026",
-        "id": "1c74cb3f658d1d19",
-        "title": "DDG2939/025 – PUBBLICAZIONE GM : AS2A – A027 – AS48 – AM01 INTEGRAZIONE",
-        "url": "https://re.istruzioneer.gov.it/2026/10/01/ddg2939-025-pubblicazione-gm-as2a-a027-as48-am01-integrazione/"
       }
     ],
     "seen_ids": [
+      "5723974ca9f7c292",
       "52b7eaa602451960",
       "f4a0d8905d2a33a9",
       "ec1534e78a5e622b",
