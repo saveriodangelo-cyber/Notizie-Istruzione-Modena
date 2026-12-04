@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_checked_at_utc": "2026-12-04T14:41:39+00:00"
+    "last_checked_at_utc": "2026-12-04T22:27:12+00:00"
   },
   "https://mo.istruzioneer.gov.it/": {
     "latest_items": [
@@ -133,6 +133,12 @@
   "https://re.istruzioneer.gov.it/": {
     "latest_items": [
       {
+        "date": "4 Dicembre 2026 4 Dicembre 2026",
+        "id": "472c7f144ae64ca1",
+        "title": "Progetto “Sport a Scuola” (3-6 e 6-11 anni) – Aperte le candidature per Tutor",
+        "url": "https://re.istruzioneer.gov.it/2026/12/04/progetto-sport-a-scuola-3-6-e-6-11-anni-aperte-le-candidature-per-tutor/"
+      },
+      {
         "date": "3 Dicembre 2026",
         "id": "2f2916da3babd2dc",
         "title": "Notifica per pubblici proclami: Trib. RE Sez. Lavoro, ricorso ex art. 414 cpc CAIAZZA DANIELA/M.I.M. N.RG. 500-2026",
@@ -245,15 +251,10 @@
         "id": "77a510652aea1438",
         "title": "Conferimento incarico di reggenza temporanea presso Istituto Comprensivo J. F. Kennedy di Reggio Emilia",
         "url": "https://re.istruzioneer.gov.it/2026/10/23/conferimento-incarico-di-reggenza-temporanea-presso-istituto-comprensivo-j-f-kennedy-di-reggio-emilia/"
-      },
-      {
-        "date": "5 Ottobre 2026 23 Ottobre 2026",
-        "id": "06dce3f12fa9422b",
-        "title": "D.D.G. 2575/2023 – GM AM12 e AM2B – integrazione",
-        "url": "https://re.istruzioneer.gov.it/2026/10/05/d-d-g-2575-2023-gm-am12-e-am2b-integrazione/"
       }
     ],
     "seen_ids": [
+      "472c7f144ae64ca1",
       "2f2916da3babd2dc",
       "9f5ebb8cd1be11ed",
       "5723974ca9f7c292",
@@ -377,6 +378,12 @@
   "https://www.istruzioneer.gov.it/": {
     "latest_items": [
       {
+        "date": "4 Dicembre 2026 4 Dicembre 2026",
+        "id": "d383f24b4271824e",
+        "title": "Avviso pubblico – progetti per il contrasto alla violenza di genere a.s. 2026/27",
+        "url": "https://www.istruzioneer.gov.it/2026/12/04/avviso-pubblico-presentazione-progetti-contrasto-violenza-di-genere/"
+      },
+      {
         "date": "4 Dicembre 2026",
         "id": "7a8c37dd7483a249",
         "title": "Selezione Osservatori esterni INVALSI a.s. 2026-2027",
@@ -387,12 +394,6 @@
         "id": "88b252e2a733fd53",
         "title": "Avviso Fondi per contrastare il fenomeno del cyberbullismo-Legge n. 234/21",
         "url": "https://www.istruzioneer.gov.it/2026/12/03/avviso-fondi-per-contrastare-il-fenomeno-del-cyberbullismo-legge-n-234-21/"
-      },
-      {
-        "date": "3 Dicembre 2026 3 Dicembre 2026",
-        "id": "5f8f612963f8f723",
-        "title": "Avviso pubblico – progetti per il contrasto alla violenza di genere a.s. 2026/27",
-        "url": "https://www.istruzioneer.gov.it/2026/12/03/avviso-pubblico-presentazione-progetti-contrasto-violenza-di-genere/"
       },
       {
         "date": "3 Dicembre 2026 3 Dicembre 2026",
@@ -438,9 +439,9 @@
       }
     ],
     "seen_ids": [
+      "d383f24b4271824e",
       "7a8c37dd7483a249",
       "88b252e2a733fd53",
-      "5f8f612963f8f723",
       "111ea8844609327b",
       "207abf9272bd25f2",
       "210d1c19ef6e9cfb",
@@ -448,6 +449,7 @@
       "d9147716fb676fa9",
       "b8577bbe593143ed",
       "05ba939354fe9a5b",
+      "5f8f612963f8f723",
       "fe96a54b37a9d54c",
       "e9b763b9fdca1aef",
       "2e985716ab6b8fbe",
@@ -636,8 +638,7 @@
       "f975077a909981ed",
       "ba9ac3e9732c77c1",
       "aad456b11b90ff10",
-      "d27d77385bec1157",
-      "5ddb915eae11f81d"
+      "d27d77385bec1157"
     ]
   }
 }
