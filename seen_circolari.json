@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_at_utc": "2026-12-14T16:24:26+00:00",
+  "last_checked_at_utc": "2026-12-15T12:53:10+00:00",
   "latest_items": [
     {
       "date": "18/12/202",
@@ -22,6 +22,13 @@
       "number": "",
       "title": "IeFP – Progetto “Accoglienza” per le classi prime del Polo Professionale",
       "url": "https://www.convittocorreggio.edu.it/circolare/iefp-progetto-accoglienza-per-le-classi-prime-del-polo-professionale-2/"
+    },
+    {
+      "date": "18/12/202",
+      "id": "13dc4f383f87c13a581a",
+      "number": "",
+      "title": "2026 15 Dic circ. n.183 Lectio brevis Polo Professionale – Sospensione attività didattiche per vacanze natalizie. Lectio brevis Polo Professionale – Sospensione attività didattiche per vacanze natalizie.",
+      "url": "https://www.convittocorreggio.edu.it/circolare/lectio-brevis-polo-professionale-sospensione-attivita-didattiche-per-vacanze-natalizie-3/"
     },
     {
       "date": "18/12/202",
@@ -88,13 +95,6 @@
     },
     {
       "date": "18/12/202",
-      "id": "4bc03c457850a6951d5f",
-      "number": "",
-      "title": "2026 04 Dic circ. n.163 Convocazione della Commissione Inclusione – Mercoledì 9 dicembre 2026. Convocazione della Commissione Inclusione – Mercoledì 9 dicembre 2026.",
-      "url": "https://www.convittocorreggio.edu.it/circolare/convocazione-della-commissione-inclusione-mercoledi-9-dicembre-2026/"
-    },
-    {
-      "date": "18/12/202",
       "id": "f644c01aa52b628ff81a",
       "number": "",
       "title": "2",
@@ -133,6 +133,7 @@
     "b8c0fbc622317f39e834",
     "040394c0e5c931209e31",
     "7d309ce5bfb6c96b6656",
+    "13dc4f383f87c13a581a",
     "40a825e0a272586c8759",
     "28fd4ccd55bae555061b",
     "6dafa24a949007c38671",
@@ -142,12 +143,12 @@
     "7cbb9ed3c22de1190498",
     "9be25dbf65420ff83696",
     "3fcbbaec082622980c74",
-    "4bc03c457850a6951d5f",
     "f644c01aa52b628ff81a",
     "9b764765971a1e33e24d",
     "4720f74e8623525e0696",
     "42ef103310cd8d21b3df",
     "18b461fd0a237e0f441e",
+    "4bc03c457850a6951d5f",
     "7a2832460063b1563105",
     "16e00da5b31e521496e7",
     "1480188516c30d6a3b59",
