@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_checked_at_utc": "2026-12-14T08:44:03+00:00"
+    "last_checked_at_utc": "2026-12-15T06:31:34+00:00"
   },
   "https://mo.istruzioneer.gov.it/": {
     "latest_items": [
@@ -133,6 +133,18 @@
   "https://re.istruzioneer.gov.it/": {
     "latest_items": [
       {
+        "date": "14 Dicembre 2026",
+        "id": "9539fed2bc6cb6de",
+        "title": "D.D.G.2865/2026-Concorso Secondaria-Costituzione commissioni giudicatrici",
+        "url": "https://re.istruzioneer.gov.it/2026/12/14/d-d-g-2865-2026-concorso-secondaria-costituzione-commissioni-giudicatrici/"
+      },
+      {
+        "date": "14 Dicembre 2026",
+        "id": "11db0a567ae8bd13",
+        "title": "D.D.G.2864/2026-Concorso infanzia/primaria-Costituzione commissioni giudicatrici",
+        "url": "https://re.istruzioneer.gov.it/2026/12/14/d-d-g-2864-2026-concorso-infanzia-primaria-costituzione-commissioni-giudicatrici/"
+      },
+      {
         "date": "11 Dicembre 2026",
         "id": "91678a2452ac064c",
         "title": "Concorsi ordinari Infanzia, Primaria e Secondaria: D.D.G. 2864 e D.D.G. 2865",
@@ -239,21 +251,11 @@
         "id": "3fb45adf4766a499",
         "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – SEDICESIMA FASE",
         "url": "https://re.istruzioneer.gov.it/2026/11/04/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-sedicesima-fase/"
-      },
-      {
-        "date": "28 Ottobre 2026",
-        "id": "deff3824c5780f64",
-        "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – QUINDICESIMA FASE",
-        "url": "https://re.istruzioneer.gov.it/2026/10/28/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-quindicesima-fase/"
-      },
-      {
-        "date": "26 Ottobre 2026",
-        "id": "e708e997dd73a3db",
-        "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – QUATTORDICESIMA FASE",
-        "url": "https://re.istruzioneer.gov.it/2026/10/26/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-quattordicesima-fase/"
       }
     ],
     "seen_ids": [
+      "9539fed2bc6cb6de",
+      "11db0a567ae8bd13",
       "91678a2452ac064c",
       "b156ad52056378fb",
       "472c7f144ae64ca1",
@@ -380,6 +382,18 @@
   "https://www.istruzioneer.gov.it/": {
     "latest_items": [
       {
+        "date": "14 Dicembre 2026",
+        "id": "f1f8f4f0d7cc8812",
+        "title": "D.D.G.2865/2026-Concorso Secondaria-Costituzione commissioni giudicatrici",
+        "url": "https://www.istruzioneer.gov.it/2026/12/14/d-d-g-2865-2026-concorso-secondaria-costituzione-commissioni-giudicatrici/"
+      },
+      {
+        "date": "14 Dicembre 2026",
+        "id": "87dd54cbf9fdec7f",
+        "title": "D.D.G.2864/2026-Concorso infanzia/primaria-Costituzione commissioni giudicatrici",
+        "url": "https://www.istruzioneer.gov.it/2026/12/14/d-d-g-2864-2026-concorso-infanzia-primaria-costituzione-commissioni-giudicatrici/"
+      },
+      {
         "date": "11 Dicembre 2026 11 Dicembre 2026",
         "id": "752fb25a9852e49f",
         "title": "PUBBLICAZIONE STATO DELLE NOMINE DALLE GRADUATORIE DEI CONCORSI – IRC",
@@ -426,21 +440,11 @@
         "id": "111ea8844609327b",
         "title": "Avviso individuazione proposte progettuali su benessere e legalità a.s. 2026/27",
         "url": "https://www.istruzioneer.gov.it/2026/12/03/avviso-individuazione-proposte-progettuali-su-benessere-e-legalita-a-s-2026-27/"
-      },
-      {
-        "date": "3 Dicembre 2026",
-        "id": "207abf9272bd25f2",
-        "title": "Avviso pubblico “Chi rispetta… vince” – a.s. 2026/2027",
-        "url": "https://www.istruzioneer.gov.it/2026/12/03/avviso-pubblico-chi-rispetta-vince-a-s-2026-2027/"
-      },
-      {
-        "date": "1 Dicembre 2026",
-        "id": "210d1c19ef6e9cfb",
-        "title": "P.I. USR ER e ERT per FSL – Esito manifestazioni d’interesse a.s. 2026-2027",
-        "url": "https://www.istruzioneer.gov.it/2026/12/01/p-i-usr-er-e-ert-per-fsl-esito-manifestazioni-dinteresse-a-s-2026-2027/"
       }
     ],
     "seen_ids": [
+      "f1f8f4f0d7cc8812",
+      "87dd54cbf9fdec7f",
       "752fb25a9852e49f",
       "f941c1d44a34f167",
       "6897ea4110146929",
@@ -638,9 +642,7 @@
       "7315eb5b5e2dd635",
       "9738aacf10220906",
       "71392751c8377231",
-      "e107b3a434e08c5d",
-      "c876472fed63a31b",
-      "a8c6d1be30df3ab3"
+      "e107b3a434e08c5d"
     ]
   }
 }
