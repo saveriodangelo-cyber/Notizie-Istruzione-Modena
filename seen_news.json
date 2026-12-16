@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_checked_at_utc": "2026-12-16T02:37:46+00:00"
+    "last_checked_at_utc": "2026-12-16T14:12:51+00:00"
   },
   "https://mo.istruzioneer.gov.it/": {
     "latest_items": [
@@ -133,6 +133,18 @@
   "https://re.istruzioneer.gov.it/": {
     "latest_items": [
       {
+        "date": "16 Dicembre 2026",
+        "id": "6781ea17798e62c5",
+        "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – VENTICINQUESIMA FASE",
+        "url": "https://re.istruzioneer.gov.it/2026/12/16/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-venticinquesima-fase/"
+      },
+      {
+        "date": "16 Dicembre 2026",
+        "id": "8111b58f081b9b7a",
+        "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – VENTIQUATTRESIMA FASE",
+        "url": "https://re.istruzioneer.gov.it/2026/12/16/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventiquattresima-fase/"
+      },
+      {
         "date": "14 Dicembre 2026",
         "id": "9539fed2bc6cb6de",
         "title": "D.D.G.2865/2026-Concorso Secondaria-Costituzione commissioni giudicatrici",
@@ -239,21 +251,11 @@
         "id": "072d83e7ff39d4e9",
         "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – DICIOTTESIMA FASE",
         "url": "https://re.istruzioneer.gov.it/2026/11/09/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-diciottesima-fase/"
-      },
-      {
-        "date": "6 Novembre 2026",
-        "id": "bdab4b32ffcca023",
-        "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – DICIASSETTESIMA FASE",
-        "url": "https://re.istruzioneer.gov.it/2026/11/06/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-diciassettesima-fase/"
-      },
-      {
-        "date": "4 Novembre 2026",
-        "id": "3fb45adf4766a499",
-        "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – SEDICESIMA FASE",
-        "url": "https://re.istruzioneer.gov.it/2026/11/04/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-sedicesima-fase/"
       }
     ],
     "seen_ids": [
+      "6781ea17798e62c5",
+      "8111b58f081b9b7a",
       "9539fed2bc6cb6de",
       "11db0a567ae8bd13",
       "91678a2452ac064c",
