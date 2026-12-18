@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_checked_at_utc": "2026-12-18T17:52:15+00:00"
+    "last_checked_at_utc": "2026-12-18T21:52:55+00:00"
   },
   "https://mo.istruzioneer.gov.it/": {
     "latest_items": [
@@ -384,6 +384,12 @@
   "https://www.istruzioneer.gov.it/": {
     "latest_items": [
       {
+        "date": "18 Dicembre 2026",
+        "id": "ccb70d0c7e086962",
+        "title": "Periodo di prova e formazione docenti a.s. 2026/2027 rilevazione",
+        "url": "https://www.istruzioneer.gov.it/2026/12/18/periodo-di-prova-e-formazione-docenti-a-s-2026-2027-rilevazione/"
+      },
+      {
         "date": "17 Dicembre 2026",
         "id": "bfc3921d568218f0",
         "title": "Concorsi ordinari Scuola D.D.G. 2864 e 2865 – scioglimento riserve",
@@ -436,15 +442,10 @@
         "id": "d383f24b4271824e",
         "title": "Avviso pubblico – progetti per il contrasto alla violenza di genere a.s. 2026/27",
         "url": "https://www.istruzioneer.gov.it/2026/12/04/avviso-pubblico-presentazione-progetti-contrasto-violenza-di-genere/"
-      },
-      {
-        "date": "4 Dicembre 2026",
-        "id": "7a8c37dd7483a249",
-        "title": "Selezione Osservatori esterni INVALSI a.s. 2026-2027",
-        "url": "https://www.istruzioneer.gov.it/2026/12/04/selezione-osservatori-esterni-invalsi-a-s-2026-2027/"
       }
     ],
     "seen_ids": [
+      "ccb70d0c7e086962",
       "bfc3921d568218f0",
       "b9fc931853db3634",
       "f1f8f4f0d7cc8812",
@@ -643,8 +644,7 @@
       "f6f41bfb6b86d591",
       "9fad1ca83ff142f6",
       "5f663bf84e305075",
-      "7315eb5b5e2dd635",
-      "9738aacf10220906"
+      "7315eb5b5e2dd635"
     ]
   }
 }
