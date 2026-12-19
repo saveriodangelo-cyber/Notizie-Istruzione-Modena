@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_checked_at_utc": "2026-12-19T06:55:55+00:00"
+    "last_checked_at_utc": "2026-12-19T13:09:05+00:00"
   },
   "https://mo.istruzioneer.gov.it/": {
     "latest_items": [
@@ -384,9 +384,9 @@
   "https://www.istruzioneer.gov.it/": {
     "latest_items": [
       {
-        "date": "18 Dicembre 2026",
-        "id": "ccb70d0c7e086962",
-        "title": "Periodo di prova e formazione docenti a.s. 2026/2027 rilevazione",
+        "date": "18 Dicembre 2026 19 Dicembre 2026",
+        "id": "432624042e9b042d",
+        "title": "Periodo di prova e formazione docenti a.s. 2026/2027: rilevazione",
         "url": "https://www.istruzioneer.gov.it/2026/12/18/periodo-di-prova-e-formazione-docenti-a-s-2026-2027-rilevazione/"
       },
       {
@@ -445,7 +445,7 @@
       }
     ],
     "seen_ids": [
-      "ccb70d0c7e086962",
+      "432624042e9b042d",
       "bfc3921d568218f0",
       "b9fc931853db3634",
       "f1f8f4f0d7cc8812",
@@ -455,6 +455,7 @@
       "6897ea4110146929",
       "18e8e2b82eb8c139",
       "d383f24b4271824e",
+      "ccb70d0c7e086962",
       "7a8c37dd7483a249",
       "88b252e2a733fd53",
       "111ea8844609327b",
@@ -643,8 +644,7 @@
       "704b5dd528c735d0",
       "f6f41bfb6b86d591",
       "9fad1ca83ff142f6",
-      "5f663bf84e305075",
-      "7315eb5b5e2dd635"
+      "5f663bf84e305075"
     ]
   }
 }
