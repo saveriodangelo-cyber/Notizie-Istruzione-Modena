@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_checked_at_utc": "2026-12-21T10:24:22+00:00"
+    "last_checked_at_utc": "2026-12-21T19:56:12+00:00"
   },
   "https://mo.istruzioneer.gov.it/": {
     "latest_items": [
@@ -133,6 +133,18 @@
   "https://re.istruzioneer.gov.it/": {
     "latest_items": [
       {
+        "date": "21 Dicembre 2026",
+        "id": "3d8eb7ae8298c901",
+        "title": "Concorsi ordinari Scuola D.D.G. 2864 e 2865 – scioglimento riserve",
+        "url": "https://re.istruzioneer.gov.it/2026/12/21/concorsi-ordinari-scuola-d-d-g-2864-e-2865-scioglimento-riserve/"
+      },
+      {
+        "date": "21 Dicembre 2026",
+        "id": "beeaac7932f5ba25",
+        "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – VENTISEIESIMA FASE",
+        "url": "https://re.istruzioneer.gov.it/2026/12/21/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventiseiesima-fase/"
+      },
+      {
         "date": "16 Dicembre 2026",
         "id": "6781ea17798e62c5",
         "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – VENTICINQUESIMA FASE",
@@ -239,21 +251,11 @@
         "id": "12df5286a45eff89",
         "title": "D.D.G. 2575/23 – Integrazione GM AM2B",
         "url": "https://re.istruzioneer.gov.it/2026/11/10/d-d-g-2575-23-integrazione-gm-am2b/"
-      },
-      {
-        "date": "28 Ottobre 2026 10 Novembre 2026",
-        "id": "b057d41cfffb1633",
-        "title": "Notifica per pubblici proclami: Trib. RE Sez. Lavoro, ricorso ex art. 414 cpc Romeo Alessandro c/ M.I.M. – RG 1242/2026.",
-        "url": "https://re.istruzioneer.gov.it/2026/10/28/notifica-per-pubblici-proclami-trib-re-sez-lavoro-ricorso-ex-art-414-cpc-romeo-alessandro-c-m-i-m-rg-1242-2026/"
-      },
-      {
-        "date": "9 Novembre 2026",
-        "id": "072d83e7ff39d4e9",
-        "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – DICIOTTESIMA FASE",
-        "url": "https://re.istruzioneer.gov.it/2026/11/09/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-diciottesima-fase/"
       }
     ],
     "seen_ids": [
+      "3d8eb7ae8298c901",
+      "beeaac7932f5ba25",
       "6781ea17798e62c5",
       "8111b58f081b9b7a",
       "9539fed2bc6cb6de",
@@ -384,6 +386,24 @@
   "https://www.istruzioneer.gov.it/": {
     "latest_items": [
       {
+        "date": "21 Dicembre 2026",
+        "id": "df2ddf55507af1fc",
+        "title": "Programmazione dell’offerta di istruzione a.s. 2027/28 – DDG 1454 del 21/12/2026",
+        "url": "https://www.istruzioneer.gov.it/2026/12/21/programmazione-dellofferta-di-istruzione-a-s-2027-28-ddg-1454-del-21-12-2026/"
+      },
+      {
+        "date": "21 Dicembre 2026",
+        "id": "0a7034bef1792712",
+        "title": "Programmazione della rete scolastica a.s. 2027/2028 – DDG 1455 del 21/12/2026",
+        "url": "https://www.istruzioneer.gov.it/2026/12/21/programmazione-della-rete-scolastica-a-s-2027-2028-ddg-1455-del-21-12-2026/"
+      },
+      {
+        "date": "21 Dicembre 2026",
+        "id": "b209b535433cd0cc",
+        "title": "Avviso procedura per il conferimento di incarico dirigenziale non generale",
+        "url": "https://www.istruzioneer.gov.it/2026/12/21/avviso-procedura-per-il-conferimento-di-incarico-dirigenziale-non-generale-32/"
+      },
+      {
         "date": "18 Dicembre 2026 19 Dicembre 2026",
         "id": "432624042e9b042d",
         "title": "Periodo di prova e formazione docenti a.s. 2026/2027: rilevazione",
@@ -424,27 +444,12 @@
         "id": "f941c1d44a34f167",
         "title": "PUBBLICAZIONE STATO DELLE NOMINE DALLE GRADUATORIE DEI CONCORSI",
         "url": "https://www.istruzioneer.gov.it/2026/12/11/pubblicazione-stato-delle-nomine-dalle-graduatorie-dei-concorsi-2/"
-      },
-      {
-        "date": "11 Dicembre 2026 11 Dicembre 2026",
-        "id": "6897ea4110146929",
-        "title": "Concorsi ordinari Infanzia, Primaria e Secondaria: D.D.G. 2864 e D.D.G. 2865",
-        "url": "https://www.istruzioneer.gov.it/2026/12/11/concorsi-ordinari-infanzia-primaria-e-secondaria-d-d-g-2864-e-d-d-g-2865/"
-      },
-      {
-        "date": "11 Dicembre 2026",
-        "id": "18e8e2b82eb8c139",
-        "title": "Interruzione linee telefoniche per manutenzione rete 14-18 dicembre 2026",
-        "url": "https://www.istruzioneer.gov.it/2026/12/11/interruzione-linee-telefoniche-per-manutenzione-rete-14-18-dicembre-2026/"
-      },
-      {
-        "date": "4 Dicembre 2026 4 Dicembre 2026",
-        "id": "d383f24b4271824e",
-        "title": "Avviso pubblico – progetti per il contrasto alla violenza di genere a.s. 2026/27",
-        "url": "https://www.istruzioneer.gov.it/2026/12/04/avviso-pubblico-presentazione-progetti-contrasto-violenza-di-genere/"
       }
     ],
     "seen_ids": [
+      "df2ddf55507af1fc",
+      "0a7034bef1792712",
+      "b209b535433cd0cc",
       "432624042e9b042d",
       "bfc3921d568218f0",
       "b9fc931853db3634",
@@ -641,10 +646,7 @@
       "68e50002f05a3ac8",
       "0da2e66059f41d22",
       "c2845d553f8849ec",
-      "704b5dd528c735d0",
-      "f6f41bfb6b86d591",
-      "9fad1ca83ff142f6",
-      "5f663bf84e305075"
+      "704b5dd528c735d0"
     ]
   }
 }
