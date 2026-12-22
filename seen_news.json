@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_checked_at_utc": "2026-12-22T08:47:51+00:00"
+    "last_checked_at_utc": "2026-12-22T16:40:09+00:00"
   },
   "https://mo.istruzioneer.gov.it/": {
     "latest_items": [
@@ -245,12 +245,6 @@
         "id": "78ac0c663bfc654b",
         "title": "Comunicazione Ministero Istruzione e Merito: mail massive alle scuole",
         "url": "https://re.istruzioneer.gov.it/2026/11/12/comunicazione-ministero-istruzione-e-merito-mail-massive-alle-scuole/"
-      },
-      {
-        "date": "10 Novembre 2026",
-        "id": "12df5286a45eff89",
-        "title": "D.D.G. 2575/23 – Integrazione GM AM2B",
-        "url": "https://re.istruzioneer.gov.it/2026/11/10/d-d-g-2575-23-integrazione-gm-am2b/"
       }
     ],
     "seen_ids": [
@@ -386,7 +380,19 @@
   "https://www.istruzioneer.gov.it/": {
     "latest_items": [
       {
-        "date": "21 Dicembre 2026",
+        "date": "22 Dicembre 2026 22 Dicembre 2026",
+        "id": "c8eda7ef4857fd70",
+        "title": "La formazione terziaria professionalizzante e i percorsi ITS dell’Emilia-Romagna",
+        "url": "https://www.istruzioneer.gov.it/2026/12/22/la-formazione-terziaria-professionalizzante-e-i-percorsi-its-dellemilia-romagna/"
+      },
+      {
+        "date": "22 Dicembre 2026",
+        "id": "7d3b6778cb8c060d",
+        "title": "PUBBLICAZIONE STATO DELLE NOMINE DALLE GRADUATORIE DEI CONCORSI – rettifica",
+        "url": "https://www.istruzioneer.gov.it/2026/12/22/pubblicazione-stato-delle-nomine-dalle-graduatorie-dei-concorsi-rettifica-4/"
+      },
+      {
+        "date": "21 Dicembre 2026 22 Dicembre 2026",
         "id": "df2ddf55507af1fc",
         "title": "Programmazione dell’offerta di istruzione a.s. 2027/28 – DDG 1454 del 21/12/2026",
         "url": "https://www.istruzioneer.gov.it/2026/12/21/programmazione-dellofferta-di-istruzione-a-s-2027-28-ddg-1454-del-21-12-2026/"
@@ -432,21 +438,11 @@
         "id": "87dd54cbf9fdec7f",
         "title": "D.D.G.2864/2026-Concorso infanzia/primaria-Costituzione commissioni giudicatrici",
         "url": "https://www.istruzioneer.gov.it/2026/12/14/d-d-g-2864-2026-concorso-infanzia-primaria-costituzione-commissioni-giudicatrici/"
-      },
-      {
-        "date": "11 Dicembre 2026 11 Dicembre 2026",
-        "id": "752fb25a9852e49f",
-        "title": "PUBBLICAZIONE STATO DELLE NOMINE DALLE GRADUATORIE DEI CONCORSI – IRC",
-        "url": "https://www.istruzioneer.gov.it/2026/12/11/pubblicazione-stato-delle-nomine-dalle-graduatorie-dei-concorsi-irc/"
-      },
-      {
-        "date": "11 Dicembre 2026",
-        "id": "f941c1d44a34f167",
-        "title": "PUBBLICAZIONE STATO DELLE NOMINE DALLE GRADUATORIE DEI CONCORSI",
-        "url": "https://www.istruzioneer.gov.it/2026/12/11/pubblicazione-stato-delle-nomine-dalle-graduatorie-dei-concorsi-2/"
       }
     ],
     "seen_ids": [
+      "c8eda7ef4857fd70",
+      "7d3b6778cb8c060d",
       "df2ddf55507af1fc",
       "0a7034bef1792712",
       "b209b535433cd0cc",
@@ -644,9 +640,7 @@
       "f9019b4a22b8d3a7",
       "4f631b0248af3672",
       "68e50002f05a3ac8",
-      "0da2e66059f41d22",
-      "c2845d553f8849ec",
-      "704b5dd528c735d0"
+      "0da2e66059f41d22"
     ]
   }
 }
