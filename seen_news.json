@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_checked_at_utc": "2026-12-28T09:41:48+00:00"
+    "last_checked_at_utc": "2026-12-28T20:46:22+00:00"
   },
   "https://mo.istruzioneer.gov.it/": {
     "latest_items": [
@@ -134,6 +134,12 @@
     "latest_items": [
       {
         "date": "28 Dicembre 2026",
+        "id": "2862c5df38616d54",
+        "title": "Interpello per nomine A027 -c/o LICEO CLASSICO-SCIENTIFICO “A.SPALLANZANI”",
+        "url": "https://re.istruzioneer.gov.it/2026/12/28/interpello-per-nomine-a027-c-o-liceo-classico-scientifico-a-spallanzani/"
+      },
+      {
+        "date": "28 Dicembre 2026",
         "id": "dee44210cc88c381",
         "title": "Iscrizioni alle scuole dell’infanzia e del primo e secondo ciclo a.s. 2027/2028",
         "url": "https://re.istruzioneer.gov.it/2026/12/28/iscrizioni-alle-scuole-dellinfanzia-e-del-primo-e-secondo-ciclo-a-s-2027-2028/"
@@ -245,15 +251,10 @@
         "id": "f4a0d8905d2a33a9",
         "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – VENTESIMA FASE",
         "url": "https://re.istruzioneer.gov.it/2026/11/27/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventesima-fase/"
-      },
-      {
-        "date": "25 Novembre 2026 25 Novembre 2026",
-        "id": "ec1534e78a5e622b",
-        "title": "Orientamento verso la Secondaria del 26-10-2026 – Materiali",
-        "url": "https://re.istruzioneer.gov.it/2026/11/25/orientamento-verso-la-secondaria-del-26-10-2026-materiali/"
       }
     ],
     "seen_ids": [
+      "2862c5df38616d54",
       "dee44210cc88c381",
       "cd6466b73529d58e",
       "7116dc1f21055f95",
