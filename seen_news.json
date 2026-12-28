@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_checked_at_utc": "2026-12-28T01:40:08+00:00"
+    "last_checked_at_utc": "2026-12-28T09:41:48+00:00"
   },
   "https://mo.istruzioneer.gov.it/": {
     "latest_items": [
@@ -133,6 +133,12 @@
   "https://re.istruzioneer.gov.it/": {
     "latest_items": [
       {
+        "date": "28 Dicembre 2026",
+        "id": "dee44210cc88c381",
+        "title": "Iscrizioni alle scuole dell’infanzia e del primo e secondo ciclo a.s. 2027/2028",
+        "url": "https://re.istruzioneer.gov.it/2026/12/28/iscrizioni-alle-scuole-dellinfanzia-e-del-primo-e-secondo-ciclo-a-s-2027-2028/"
+      },
+      {
         "date": "23 Dicembre 2026 23 Dicembre 2026",
         "id": "cd6466b73529d58e",
         "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – VENTISETTESIMA FASE",
@@ -245,15 +251,10 @@
         "id": "ec1534e78a5e622b",
         "title": "Orientamento verso la Secondaria del 26-10-2026 – Materiali",
         "url": "https://re.istruzioneer.gov.it/2026/11/25/orientamento-verso-la-secondaria-del-26-10-2026-materiali/"
-      },
-      {
-        "date": "18 Novembre 2026",
-        "id": "04fd398fb9f3fa96",
-        "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – DICIANNOVESIMA FASE",
-        "url": "https://re.istruzioneer.gov.it/2026/11/18/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-diciannovesima-fase/"
       }
     ],
     "seen_ids": [
+      "dee44210cc88c381",
       "cd6466b73529d58e",
       "7116dc1f21055f95",
       "fb85bacb5a5a3ce8",
