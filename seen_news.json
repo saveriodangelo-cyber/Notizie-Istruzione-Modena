@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_checked_at_utc": "2026-12-30T08:38:16+00:00"
+    "last_checked_at_utc": "2026-12-30T16:57:02+00:00"
   },
   "https://mo.istruzioneer.gov.it/": {
     "latest_items": [
@@ -133,6 +133,12 @@
   "https://re.istruzioneer.gov.it/": {
     "latest_items": [
       {
+        "date": "30 Dicembre 2026",
+        "id": "a46de86f4e2c963b",
+        "title": "Conferimento incarico di Reggenza temporanea presso IC di Montecchio Emilia",
+        "url": "https://re.istruzioneer.gov.it/2026/12/30/conferimento-incarico-di-reggenza-temporanea-presso-ic-di-montecchio-emilia/"
+      },
+      {
         "date": "28 Dicembre 2026",
         "id": "2862c5df38616d54",
         "title": "Interpello per nomine A027 -c/o LICEO CLASSICO-SCIENTIFICO “A.SPALLANZANI”",
@@ -245,15 +251,10 @@
         "id": "52b7eaa602451960",
         "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – VENTUNESIMA FASE",
         "url": "https://re.istruzioneer.gov.it/2026/12/01/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventunesima-fase/"
-      },
-      {
-        "date": "27 Novembre 2026",
-        "id": "f4a0d8905d2a33a9",
-        "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – VENTESIMA FASE",
-        "url": "https://re.istruzioneer.gov.it/2026/11/27/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventesima-fase/"
       }
     ],
     "seen_ids": [
+      "a46de86f4e2c963b",
       "2862c5df38616d54",
       "dee44210cc88c381",
       "cd6466b73529d58e",
