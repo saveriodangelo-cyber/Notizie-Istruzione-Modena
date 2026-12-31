@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_checked_at_utc": "2026-12-31T12:11:07+00:00"
+    "last_checked_at_utc": "2026-12-31T20:11:29+00:00"
   },
   "https://mo.istruzioneer.gov.it/": {
     "latest_items": [
@@ -133,6 +133,12 @@
   "https://re.istruzioneer.gov.it/": {
     "latest_items": [
       {
+        "date": "31 Dicembre 2026",
+        "id": "6fcbdb6f2ca27b7c",
+        "title": "Nomine a TD personale docente ed educativo a.s. 2026/2027 – VENTOTTESIMA FASE",
+        "url": "https://re.istruzioneer.gov.it/2026/12/31/nomine-a-td-personale-docente-ed-educativo-a-s-2026-2027-ventottesima-fase/"
+      },
+      {
         "date": "30 Dicembre 2026",
         "id": "a46de86f4e2c963b",
         "title": "Conferimento incarico di Reggenza temporanea presso IC di Montecchio Emilia",
@@ -245,15 +251,10 @@
         "id": "5723974ca9f7c292",
         "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – VENTIDUESIMA FASE",
         "url": "https://re.istruzioneer.gov.it/2026/12/02/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventiduesima-fase/"
-      },
-      {
-        "date": "1 Dicembre 2026",
-        "id": "52b7eaa602451960",
-        "title": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – VENTUNESIMA FASE",
-        "url": "https://re.istruzioneer.gov.it/2026/12/01/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventunesima-fase/"
       }
     ],
     "seen_ids": [
+      "6fcbdb6f2ca27b7c",
       "a46de86f4e2c963b",
       "2862c5df38616d54",
       "dee44210cc88c381",
